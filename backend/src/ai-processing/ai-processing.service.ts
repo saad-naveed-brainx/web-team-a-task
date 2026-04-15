@@ -8,7 +8,7 @@ export class AIProcessingService {
 
   constructor(private configService: ConfigService) {
     this.openai = new OpenAI({
-      apiKey: this.configService.get<string>('api_key'),
+      apiKey: this.configService.get<string>('API_KEY'),
     });
   }
 
